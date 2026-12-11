@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --color-ink: #29243e;
+  --color-muted: #655f78;
+  --color-line: #eeeaf4;
+  --color-brand: #6545c4;
+  --color-canvas: #faf9fd;
+}
+
+@layer base {
+  body { background: var(--color-canvas); color: var(--color-ink); font-size: 14px; }
+  button, summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  ::selection { background: #e9dfff; }
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "description": "Kelola tugas, catatan, jadwal, kebiasaan, keuangan, dan tujuan dalam satu workspace produktivitas untuk membantu pelajar dan profesional hidup lebih teratur.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
